@@ -1,0 +1,83 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#f5f5f5;
+    margin:0;
+    padding:20px;
+}
+
+h1{
+    text-align:center;
+    color:#ff5722;
+}
+
+.restaurant-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+.card{
+    width:300px;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0px 4px 10px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card-body{
+    padding:15px;
+}
+
+.card-body h2{
+    margin:0;
+    color:#333;
+}
+
+.rating{
+    color:green;
+    font-weight:bold;
+}
+.view-btn{
+
+    width:140px;
+    height:45px;
+
+    background:linear-gradient(135deg,#ff6b35,#ff5722);
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:0 5px 12px rgba(255,87,34,.35);
+}
+
+.view-btn:hover{
+
+    transform:translateY(-3px);
+
+    background:linear-gradient(135deg,#ff5722,#ff3d00);
+
+    box-shadow:0 10px 18px rgba(255,87,34,.45);
+}

@@ -1,0 +1,50 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background: linear-gradient(rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600');
+    
+    background-size:cover;
+    background-position:center;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    text-align:center;
+    color:white;
+}
+
+.container h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.container p{
+    font-size:22px;
+    margin-bottom:30px;
+}
+
+.btn{
+    text-decoration:none;
+    padding:12px 30px;
+    margin:10px;
+    border-radius:8px;
+    background:#ff5722;
+    color:white;
+    font-size:18px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#e64a19;
+}
